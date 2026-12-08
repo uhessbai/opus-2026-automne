@@ -50,7 +50,7 @@ Il n'y a pas de magie là-dedans : à chaque fois, quelqu'un a écrit une logiqu
 
 ---
 
-## Ce qu'on a fait aujourdd'hui
+## Ce qu'on a fait aujourd'hui
 
 ### Wordpress
 
